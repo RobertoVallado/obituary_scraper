@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ObituaryScraper.Worker": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
