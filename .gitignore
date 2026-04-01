@@ -1,0 +1,32 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.nupkg
+*.snupkg
+TestResults/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+
+# EF Core migrations snapshots (optional — remove if you want to track migrations)
+# **/Migrations/
+
+# Environment / secrets
+appsettings.*.json
+!appsettings.json
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude / project docs
+CLAUDE.md
+specs.md
+.claude/
+memory/
